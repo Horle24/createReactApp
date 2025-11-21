@@ -1,0 +1,68 @@
+.App {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 40px;
+  background-color: #f5f7fa;
+  margin: 0 auto 15px;
+  /* text-align: center; */
+}
+
+.player-card {
+  display: flex;
+  align-items: center;      /* vertically center image + text */
+  gap: 20px;                /* space between image and text */
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+}
+
+.img-wrapper {
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  margin: 0 auto 15px;
+  
+
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  text-align: center;
+  /* margin-bottom: 15px; */
+}
+.player-name {
+  font-size: 2.2em;
+  font-weight: bold;
+  margin: 10px 0;
+  text-align: center;
+  /* color: #2980b9; */
+}
+
+.player-info {
+  font-size: 1.1em;
+  color: #555;
+  margin-left: 100px;
+  text-align: left;
+}
+
+
+.title-section {
+  text-align: center;
+  margin: 20px 0;
+  color: #2c3e50;
+}
+
+.footer-section {
+  text-align: center;
+  margin: 20px 0;
+  color: #34495e;
+}
